@@ -1,0 +1,6 @@
+{
+  "name": "Zetta Street",
+  "description": "Edgy, confident, and uncompromising streetwear & curated vintage fashion platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
